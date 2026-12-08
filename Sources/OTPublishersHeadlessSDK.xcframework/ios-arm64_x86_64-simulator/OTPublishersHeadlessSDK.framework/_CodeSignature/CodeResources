@@ -6,275 +6,175 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		ypUeqKsduitnTJlpg9IXAkU5wSg=
+		thRtnHgRJQq09Gvsqn3qKeNvyS8=
 		</data>
-		<key>ConsentUINative.storyboardc/GOY-bj-RBJ-view-AWY-lP-rei.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/GOY-bj-RBJ-view-AWY-lP-rei.nib</key>
 		<data>
-		h/OALML7AO3a+9Bot3gbEapkHZk=
-		</data>
-		<key>ConsentUINative.storyboardc/GOY-bj-RBJ-view-AWY-lP-rei.nib/runtime.nib</key>
-		<data>
-		h/OALML7AO3a+9Bot3gbEapkHZk=
+		ny9I67gxwGuONNqfr97HONrc+Kc=
 		</data>
 		<key>ConsentUINative.storyboardc/Info.plist</key>
 		<data>
-		5/w6fysFMfampidkXjJIMC+dHCo=
+		lHiwfyrqsfk6rnptkv2WpXiccGs=
 		</data>
-		<key>ConsentUINative.storyboardc/MRX-Vz-NL4-view-rQq-Js-TIP.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/MRX-Vz-NL4-view-rQq-Js-TIP.nib</key>
 		<data>
-		qNRE6cQ4TwN8OLVJCklb4XW4C3U=
+		mSgeI3ZGDUcXcC3ojveHLJUpyd0=
 		</data>
-		<key>ConsentUINative.storyboardc/MRX-Vz-NL4-view-rQq-Js-TIP.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/NHr-iN-bQ8-view-tfH-3y-LWk.nib</key>
 		<data>
-		qNRE6cQ4TwN8OLVJCklb4XW4C3U=
+		LMNukJ9U9GVnSLmDvaAA/ortLok=
 		</data>
-		<key>ConsentUINative.storyboardc/NHr-iN-bQ8-view-tfH-3y-LWk.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/Pb9-6Y-1sC-view-bib-gm-a2t.nib</key>
 		<data>
-		7ixXbUZgTnSHtX2y2bDMFo6VjEY=
+		TMIfE1Cd2AsA3YKDTRVDHwjyhaU=
 		</data>
-		<key>ConsentUINative.storyboardc/NHr-iN-bQ8-view-tfH-3y-LWk.nib/runtime.nib</key>
-		<data>
-		7ixXbUZgTnSHtX2y2bDMFo6VjEY=
-		</data>
-		<key>ConsentUINative.storyboardc/Pb9-6Y-1sC-view-bib-gm-a2t.nib/objects-12.3+.nib</key>
-		<data>
-		ITporrRIVAG7ar6gRB0SDzarDTo=
-		</data>
-		<key>ConsentUINative.storyboardc/Pb9-6Y-1sC-view-bib-gm-a2t.nib/runtime.nib</key>
-		<data>
-		ITporrRIVAG7ar6gRB0SDzarDTo=
-		</data>
-		<key>ConsentUINative.storyboardc/SDKListController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/SDKListController.nib</key>
 		<data>
 		gzFK+ninCpjnSNN+WwzdfC/sW50=
 		</data>
-		<key>ConsentUINative.storyboardc/SDKListController.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-GOY-bj-RBJ.nib</key>
 		<data>
-		gzFK+ninCpjnSNN+WwzdfC/sW50=
+		5N4Ngk72DjKyPPrahyHcnQKZxz0=
 		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-GOY-bj-RBJ.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-MRX-Vz-NL4.nib</key>
 		<data>
-		YJOkph1nGPEJ7oPANV8tq8zdMZk=
+		V5lKjMimN3oBlBulMo97QXbM6qA=
 		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-GOY-bj-RBJ.nib/runtime.nib</key>
-		<data>
-		YJOkph1nGPEJ7oPANV8tq8zdMZk=
-		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-MRX-Vz-NL4.nib/objects-12.3+.nib</key>
-		<data>
-		IOHDt5Ku3io2/HoZexEmzk7I1R0=
-		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-MRX-Vz-NL4.nib/runtime.nib</key>
-		<data>
-		IOHDt5Ku3io2/HoZexEmzk7I1R0=
-		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-NHr-iN-bQ8.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-NHr-iN-bQ8.nib</key>
 		<data>
 		KbefSOxnioeCDH/LjP2XFwwe1W8=
 		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-NHr-iN-bQ8.nib/runtime.nib</key>
-		<data>
-		KbefSOxnioeCDH/LjP2XFwwe1W8=
-		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-Pb9-6Y-1sC.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-Pb9-6Y-1sC.nib</key>
 		<data>
 		XBEx+JEsTBi8LWkcQUkZJWVHS5Q=
 		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-Pb9-6Y-1sC.nib/runtime.nib</key>
-		<data>
-		XBEx+JEsTBi8LWkcQUkZJWVHS5Q=
-		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-dSQ-Ru-zpy.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-dSQ-Ru-zpy.nib</key>
 		<data>
 		YJDI5xIctJKiV+vyWfpYc6Ht1t0=
 		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-dSQ-Ru-zpy.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-iTW-fR-13H.nib</key>
 		<data>
-		YJDI5xIctJKiV+vyWfpYc6Ht1t0=
+		ZeBp0TqPFIvSfxO+lR3dBm/pXh0=
 		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-iTW-fR-13H.nib/objects-12.3+.nib</key>
-		<data>
-		yQLi0AYbZ04xHtjANN3cArD/qAM=
-		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-iTW-fR-13H.nib/runtime.nib</key>
-		<data>
-		yQLi0AYbZ04xHtjANN3cArD/qAM=
-		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-r1h-qN-Vh3.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-r1h-qN-Vh3.nib</key>
 		<data>
 		7odXq0M1HGgEKy4PfPJ2e+JNaLc=
 		</data>
-		<key>ConsentUINative.storyboardc/UIViewController-r1h-qN-Vh3.nib/runtime.nib</key>
-		<data>
-		7odXq0M1HGgEKy4PfPJ2e+JNaLc=
-		</data>
-		<key>ConsentUINative.storyboardc/VendorListViewController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/VendorListViewController.nib</key>
 		<data>
 		o6RCDJh7fxRXAXDiNbRbj5PvIAc=
 		</data>
-		<key>ConsentUINative.storyboardc/VendorListViewController.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/Wad-7G-Ovm-view-i9w-kF-0eQ.nib</key>
 		<data>
-		o6RCDJh7fxRXAXDiNbRbj5PvIAc=
+		xZxGU82gGUNsmcHdnGnGBrsFpvE=
 		</data>
-		<key>ConsentUINative.storyboardc/Wad-7G-Ovm-view-i9w-kF-0eQ.nib/objects-12.3+.nib</key>
-		<data>
-		VL97Jop7IcCQ6cKMic1bxGvXNts=
-		</data>
-		<key>ConsentUINative.storyboardc/Wad-7G-Ovm-view-i9w-kF-0eQ.nib/runtime.nib</key>
-		<data>
-		TwVXQt5VCdvVZVDRvLVYyWNVtkk=
-		</data>
-		<key>ConsentUINative.storyboardc/bannerViewController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/bannerViewController.nib</key>
 		<data>
 		3yQAunVzb0jSahEadkSC3Tdyl00=
 		</data>
-		<key>ConsentUINative.storyboardc/bannerViewController.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/dSQ-Ru-zpy-view-8yG-79-SXS.nib</key>
 		<data>
-		3yQAunVzb0jSahEadkSC3Tdyl00=
+		kzQdVpfFayU9rUTOF5ils23531w=
 		</data>
-		<key>ConsentUINative.storyboardc/dSQ-Ru-zpy-view-8yG-79-SXS.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/hSs-ng-G2K-view-Hqe-nD-Abk.nib</key>
 		<data>
-		Btva0piZIdQCFska5uIdX4De0J0=
+		mdzh92BfIe1woiWoSXIf+g0SjuM=
 		</data>
-		<key>ConsentUINative.storyboardc/dSQ-Ru-zpy-view-8yG-79-SXS.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/iTW-fR-13H-view-NB8-7x-6YA.nib</key>
 		<data>
-		Btva0piZIdQCFska5uIdX4De0J0=
+		1OmrxlY4MgyvrBWldlhWGX45aYI=
 		</data>
-		<key>ConsentUINative.storyboardc/hSs-ng-G2K-view-Hqe-nD-Abk.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/jMB-mY-NFO-view-voS-7S-2We.nib</key>
 		<data>
-		Tmej4kcK/9toCINF1KGa7mv8ld4=
+		8oOz66GsOb4mAqaRc0S9ytNBlyc=
 		</data>
-		<key>ConsentUINative.storyboardc/hSs-ng-G2K-view-Hqe-nD-Abk.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/kOR-m6-XzX-view-TVH-4p-RwS.nib</key>
 		<data>
-		Tmej4kcK/9toCINF1KGa7mv8ld4=
+		waL6z5q7ZMk/P7HvRtV1H31yi94=
 		</data>
-		<key>ConsentUINative.storyboardc/iTW-fR-13H-view-NB8-7x-6YA.nib/objects-12.3+.nib</key>
-		<data>
-		CbNXvVq+TQNzrapjKnPTRP57W6I=
-		</data>
-		<key>ConsentUINative.storyboardc/iTW-fR-13H-view-NB8-7x-6YA.nib/runtime.nib</key>
-		<data>
-		CbNXvVq+TQNzrapjKnPTRP57W6I=
-		</data>
-		<key>ConsentUINative.storyboardc/jMB-mY-NFO-view-voS-7S-2We.nib/objects-12.3+.nib</key>
-		<data>
-		ooDHaX2yqiX2fZtChPwfmQ7PiJU=
-		</data>
-		<key>ConsentUINative.storyboardc/jMB-mY-NFO-view-voS-7S-2We.nib/runtime.nib</key>
-		<data>
-		ooDHaX2yqiX2fZtChPwfmQ7PiJU=
-		</data>
-		<key>ConsentUINative.storyboardc/pcViewController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/pcViewController.nib</key>
 		<data>
 		754U3gxoEJ738vkxEd8DNg8ho6Y=
 		</data>
-		<key>ConsentUINative.storyboardc/pcViewController.nib/runtime.nib</key>
-		<data>
-		754U3gxoEJ738vkxEd8DNg8ho6Y=
-		</data>
-		<key>ConsentUINative.storyboardc/permissionConsentVC.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/permissionConsentVC.nib</key>
 		<data>
 		p4kS/1Rm9bxbbBMC0eKJEggSZG0=
 		</data>
-		<key>ConsentUINative.storyboardc/permissionConsentVC.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/r1h-qN-Vh3-view-tYb-z0-PDn.nib</key>
 		<data>
-		p4kS/1Rm9bxbbBMC0eKJEggSZG0=
+		oEc2QEL4kRyxs8S9rhJGPpQqj5A=
 		</data>
-		<key>ConsentUINative.storyboardc/r1h-qN-Vh3-view-tYb-z0-PDn.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/showGlobalOptOutView.nib</key>
 		<data>
-		Vep0oqQ+9cBLbGCxkeIKsrJcMo0=
+		+6V7F0YENkp+uqQ5mAbTkZE4mO4=
 		</data>
-		<key>ConsentUINative.storyboardc/r1h-qN-Vh3-view-tYb-z0-PDn.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/tgB-Cz-Q8X-view-Fdg-wR-04j.nib</key>
 		<data>
-		Vep0oqQ+9cBLbGCxkeIKsrJcMo0=
+		ce8Lc4s78tLyUHIZerayhd77WQY=
 		</data>
-		<key>ConsentUINative.storyboardc/tgB-Cz-Q8X-view-Fdg-wR-04j.nib/objects-12.3+.nib</key>
-		<data>
-		3zAJSAA28NpGJ9RGzst8niL5dqg=
-		</data>
-		<key>ConsentUINative.storyboardc/tgB-Cz-Q8X-view-Fdg-wR-04j.nib/runtime.nib</key>
-		<data>
-		3zAJSAA28NpGJ9RGzst8niL5dqg=
-		</data>
-		<key>ConsentUINative.storyboardc/ucPurposesVC.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/ucPurposesVC.nib</key>
 		<data>
 		QxbNUD6R3AVmKuC45ASYWNscMbc=
 		</data>
-		<key>ConsentUINative.storyboardc/ucPurposesVC.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/vk9-MY-be9-view-W5K-nk-BJv.nib</key>
 		<data>
-		QxbNUD6R3AVmKuC45ASYWNscMbc=
+		03tEUfye45ECTjIgGWHKvESxoPs=
 		</data>
-		<key>ConsentUINative.storyboardc/vk9-MY-be9-view-W5K-nk-BJv.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/z74-J0-gFX-view-oHQ-HO-PIc.nib</key>
 		<data>
-		018EXRgXwCAzxuCSwuy5ZyxeCFc=
-		</data>
-		<key>ConsentUINative.storyboardc/vk9-MY-be9-view-W5K-nk-BJv.nib/runtime.nib</key>
-		<data>
-		018EXRgXwCAzxuCSwuy5ZyxeCFc=
-		</data>
-		<key>ConsentUINative.storyboardc/z74-J0-gFX-view-oHQ-HO-PIc.nib/objects-12.3+.nib</key>
-		<data>
-		dwEgwLIKpoRZBef1kQE4llCdcIk=
-		</data>
-		<key>ConsentUINative.storyboardc/z74-J0-gFX-view-oHQ-HO-PIc.nib/runtime.nib</key>
-		<data>
-		dwEgwLIKpoRZBef1kQE4llCdcIk=
+		FWLMQqJ7p1D0sXvgXMLjGbnHRwg=
 		</data>
 		<key>Headers/OTPublishersHeadlessSDK-Swift.h</key>
 		<data>
-		SFgvEBCqi5uIM/ekGhczx9ljKZc=
+		AIE+km5ymUnU2Vi6NZEAfYRHa3k=
 		</data>
 		<key>Headers/OTPublishersHeadlessSDK.h</key>
 		<data>
-		EO1NKli2xRUbRiOIjtiglI3V3d0=
-		</data>
-		<key>Headers/TCF2Encoder.h</key>
-		<data>
-		ZgD0JLuO2ff8YmUYzYnTMnWGZHQ=
+		GF2uck8QkwCUePbzsFrUmI2cs+c=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		fCBU7yOdFm5V1UTEZ3O6NL66vnM=
+		/UqaN3soh0Qh16zOUH/wQJ43oGo=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		H9ei9AlGZFWyu4BRyKbTMHH1OS8=
+		um9ZfdgZAZKogufuxHI0CG0j+No=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		FMlOCE3xnMaz50OXLFeCBzfY9Kg=
+		6ifFgT0kY7gryYlrqSLLAJhBlJU=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		T8wnkVFtSvU9QSWcGkPKxoJwq/E=
+		EuK5B8gLuvvBY8niOmD6dvpwiAE=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		FMlOCE3xnMaz50OXLFeCBzfY9Kg=
+		6ifFgT0kY7gryYlrqSLLAJhBlJU=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		jIvKpzBQjY2926F7fo3PGoOOHzc=
+		anWtrYulB5OFeTx0l05VhVPBrIo=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		H9ei9AlGZFWyu4BRyKbTMHH1OS8=
+		um9ZfdgZAZKogufuxHI0CG0j+No=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		eca6zQzfwmszui+/itlzUtzviXg=
+		mPRSYQmLfVFS2ygUNLG8M2rIw3U=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		dLVtBdR5EeZFrFNe3cvPJsTwndM=
+		2cCTT72yzXoJVPk7aDUgKD0LuUI=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		eca6zQzfwmszui+/itlzUtzviXg=
+		mPRSYQmLfVFS2ygUNLG8M2rIw3U=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		UgzC+KQ0GaKMYpm7e8o/qc252oc=
+		LzQ9aKjtIV7SYIPeDOqed0oeawc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -288,10 +188,6 @@
 		<data>
 		UJVvW7jpEm6ENQUP1qEMCSfSzNk=
 		</data>
-		<key>SnackBarView.nib</key>
-		<data>
-		k0KWmbWaOb4zX/Nz5CqJnzsC7ps=
-		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
@@ -299,469 +195,294 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BhUhN7y6tCOLz+tOFD6f5UghYctzIqzmt8/R9alh4iY=
+			OIZL9P/3MoQRtXChAC6w3PfuYzE1rp8Sd90QTasKy1I=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/GOY-bj-RBJ-view-AWY-lP-rei.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/GOY-bj-RBJ-view-AWY-lP-rei.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IxTvwyUt1NPc6L60Kj5G/GeP953yw/NSMGzZrxSM7SE=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/GOY-bj-RBJ-view-AWY-lP-rei.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			IxTvwyUt1NPc6L60Kj5G/GeP953yw/NSMGzZrxSM7SE=
+			my/XFe8gJ8ywA5mPyJY7z3BI7jB9M/5u57EZeRX4kgc=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QOuIatfBxQ3XicdgOhINPwtL90DMtUZKIjHz8gbyh2A=
+			VXGRqCizMT8yifWjbLFc/dJTriU78h/l7z/OZfZZGas=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/MRX-Vz-NL4-view-rQq-Js-TIP.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/MRX-Vz-NL4-view-rQq-Js-TIP.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JikGAbYFZVhLhvluX6islNEPSqqsbk6/n3x8vPFXEzQ=
+			1CbA3X2/MZR92rf098ZxtBmR0i/Z+bPcCeA1j0JQ488=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/MRX-Vz-NL4-view-rQq-Js-TIP.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/NHr-iN-bQ8-view-tfH-3y-LWk.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JikGAbYFZVhLhvluX6islNEPSqqsbk6/n3x8vPFXEzQ=
+			7wemY21FAVumfIYkxs05qlxQyf5U1mBi4OSmyt1Grgc=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/NHr-iN-bQ8-view-tfH-3y-LWk.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/Pb9-6Y-1sC-view-bib-gm-a2t.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SV1F+lCIkucm6NgUs1VCGxIoGAESEfrB/kxKFjES944=
+			iYL9GTIXlIMSJi1TqeQPgwXwGB7wJIsns15Qvtmemb4=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/NHr-iN-bQ8-view-tfH-3y-LWk.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			SV1F+lCIkucm6NgUs1VCGxIoGAESEfrB/kxKFjES944=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/Pb9-6Y-1sC-view-bib-gm-a2t.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vosKDSvfatc59FmbWeD5M9Kw3mvhcLIekrjqxLpObMw=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/Pb9-6Y-1sC-view-bib-gm-a2t.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vosKDSvfatc59FmbWeD5M9Kw3mvhcLIekrjqxLpObMw=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/SDKListController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/SDKListController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			RRdLZsjBy16JqWs5FEJteaH9EuxyYfHzm+lWSv2VZKA=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/SDKListController.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-GOY-bj-RBJ.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RRdLZsjBy16JqWs5FEJteaH9EuxyYfHzm+lWSv2VZKA=
+			AM3kWl7yuocda7os4l3tbbih/kX1gYM780/wLsFQGtY=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-GOY-bj-RBJ.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-MRX-Vz-NL4.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EZ+BDLAXmVHciZS6odMPVHmFyyw6UeLInFCedv+4BjI=
+			C7S+LNGrwy7BduTEQ1GM/JHgU5EqkImvR6hSS6TG/qY=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-GOY-bj-RBJ.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EZ+BDLAXmVHciZS6odMPVHmFyyw6UeLInFCedv+4BjI=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-MRX-Vz-NL4.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			DTkn35ETd1RW+tlxhXfQdMF+U8C9neo+O7Afflu49E8=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-MRX-Vz-NL4.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			DTkn35ETd1RW+tlxhXfQdMF+U8C9neo+O7Afflu49E8=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-NHr-iN-bQ8.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-NHr-iN-bQ8.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			Fv9WzpGzvXRtyWZcFVfGNf/tCjVw6r7iFKc2S60/Cz0=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-NHr-iN-bQ8.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Fv9WzpGzvXRtyWZcFVfGNf/tCjVw6r7iFKc2S60/Cz0=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-Pb9-6Y-1sC.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-Pb9-6Y-1sC.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			0X64Ugt0sVRU1gW9xzk6Bh6Rnb+t/akH6bqNK+ZBVjI=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-Pb9-6Y-1sC.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0X64Ugt0sVRU1gW9xzk6Bh6Rnb+t/akH6bqNK+ZBVjI=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-dSQ-Ru-zpy.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-dSQ-Ru-zpy.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			R1pms3QUtq4WOQeW/YjxJPWrW7KLoUnWVWGN0gd0gQM=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-dSQ-Ru-zpy.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-iTW-fR-13H.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R1pms3QUtq4WOQeW/YjxJPWrW7KLoUnWVWGN0gd0gQM=
+			k1PkMNRswIxVM14aWy0eTsUNfoZH3p/Z0d43MA4jexE=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-iTW-fR-13H.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Oi45NxXZpEY+32ATmO9DggKD/hjX9vP1xr/ONkNuTeE=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-iTW-fR-13H.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Oi45NxXZpEY+32ATmO9DggKD/hjX9vP1xr/ONkNuTeE=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-r1h-qN-Vh3.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/UIViewController-r1h-qN-Vh3.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			KeTTb0SLDR66mo9iNE1RYKx0FE+sDBw3l7r1nm2GXZY=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/UIViewController-r1h-qN-Vh3.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KeTTb0SLDR66mo9iNE1RYKx0FE+sDBw3l7r1nm2GXZY=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/VendorListViewController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/VendorListViewController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			V/PzDcr0LPjlaME+8a8gGiR+qfzzYw9PI8qchsvo8aA=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/VendorListViewController.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/Wad-7G-Ovm-view-i9w-kF-0eQ.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			V/PzDcr0LPjlaME+8a8gGiR+qfzzYw9PI8qchsvo8aA=
+			Z1wiWeP6FF6uN2OAukM1+z6+cU3gxE0RWzE17EkX3kE=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/Wad-7G-Ovm-view-i9w-kF-0eQ.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ZmefOI01Xhzki35kTiN5fq69Zv+9z5EfHn1j7CHv4rc=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/Wad-7G-Ovm-view-i9w-kF-0eQ.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			apfQ4PSa6kRecFKt2RzIyivOvKLW2OpGc1v6J7Bc1t8=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/bannerViewController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/bannerViewController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			kOzgP8ZjQKfHUFFchsdDtJvpXlq3njL6JHXsOVR4kbY=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/bannerViewController.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/dSQ-Ru-zpy-view-8yG-79-SXS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kOzgP8ZjQKfHUFFchsdDtJvpXlq3njL6JHXsOVR4kbY=
+			9ir8YxlhV2STBP9+5SNnG5SQpS1FFyMKRUSZbqnXRV4=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/dSQ-Ru-zpy-view-8yG-79-SXS.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/hSs-ng-G2K-view-Hqe-nD-Abk.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R9BRzW+xyX0YT8edGyc0if9qnzrHD5nUbGAi5jRm2Q8=
+			iLyZw7Gwqt34Uhfg971d38gsxAlnf/bNZd+MllyNRh0=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/dSQ-Ru-zpy-view-8yG-79-SXS.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/iTW-fR-13H-view-NB8-7x-6YA.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R9BRzW+xyX0YT8edGyc0if9qnzrHD5nUbGAi5jRm2Q8=
+			A8L1IW30aEpQNBv22JJ5xVACizIo8IHZDwl/+6wryoY=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/hSs-ng-G2K-view-Hqe-nD-Abk.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/jMB-mY-NFO-view-voS-7S-2We.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NtaQDJgzqKTUQjnt7hhNscCl2kezy8Hn8BAb7gXCMhY=
+			z7IBIdYBgPlFOg5kQ94vhWzUrDIhzPR9am80CI/aXvs=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/hSs-ng-G2K-view-Hqe-nD-Abk.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/kOR-m6-XzX-view-TVH-4p-RwS.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NtaQDJgzqKTUQjnt7hhNscCl2kezy8Hn8BAb7gXCMhY=
+			0jBswSd6nFNotMJ08ckGdOQkABZRFF3l2hD7bZhb32g=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/iTW-fR-13H-view-NB8-7x-6YA.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			1mLCF3EFfqrcvhuIiyOzvQ1jjK/X9f185YjkqiiC9NM=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/iTW-fR-13H-view-NB8-7x-6YA.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			1mLCF3EFfqrcvhuIiyOzvQ1jjK/X9f185YjkqiiC9NM=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/jMB-mY-NFO-view-voS-7S-2We.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MKMnxOrLQj8oPV4Y9lEu11M7eiVh2zjy9g556X8XXhE=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/jMB-mY-NFO-view-voS-7S-2We.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MKMnxOrLQj8oPV4Y9lEu11M7eiVh2zjy9g556X8XXhE=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/pcViewController.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/pcViewController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			+qqSgzLOG1nFim2g+UMK+srnOU5yJCkS6RraRszdEdg=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/pcViewController.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+qqSgzLOG1nFim2g+UMK+srnOU5yJCkS6RraRszdEdg=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/permissionConsentVC.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/permissionConsentVC.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			pnv6UICOgh6F32k6QU5ic10x1lXUt7/XchUdCo6WPgI=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/permissionConsentVC.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/r1h-qN-Vh3-view-tYb-z0-PDn.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pnv6UICOgh6F32k6QU5ic10x1lXUt7/XchUdCo6WPgI=
+			h5OoBi5QVNrCDdyz4H0LV7szN4hRgjRBdZ0gOrj8eHQ=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/r1h-qN-Vh3-view-tYb-z0-PDn.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/showGlobalOptOutView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			X8slXzhIl9v2U50lxBTvnXxM+dOjx1rKYzRNeTwbSLo=
+			rjmFGu2ZoN4YtN1VGkLaPxaVCVwqgbZCZFEFKpnE7Pw=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/r1h-qN-Vh3-view-tYb-z0-PDn.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/tgB-Cz-Q8X-view-Fdg-wR-04j.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			X8slXzhIl9v2U50lxBTvnXxM+dOjx1rKYzRNeTwbSLo=
+			r1lfm/k8z+OnBncMA3emVD1CbyO5i1JHBW2TtdDMB4M=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/tgB-Cz-Q8X-view-Fdg-wR-04j.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			S8r8JvgHaewifqRMMObiVN2rsQ9Fec7AsCdyrENxlBQ=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/tgB-Cz-Q8X-view-Fdg-wR-04j.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			S8r8JvgHaewifqRMMObiVN2rsQ9Fec7AsCdyrENxlBQ=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/ucPurposesVC.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/ucPurposesVC.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			ZAKenSEd8s19dtwWil2bv+/dF7glw/1v7D9Yi9VF81w=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/ucPurposesVC.nib/runtime.nib</key>
+		<key>ConsentUINative.storyboardc/vk9-MY-be9-view-W5K-nk-BJv.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZAKenSEd8s19dtwWil2bv+/dF7glw/1v7D9Yi9VF81w=
+			CAS7pZacdlUE4pFsPFL6Pfe+z3D7avhVx5ddbIJY6MY=
 			</data>
 		</dict>
-		<key>ConsentUINative.storyboardc/vk9-MY-be9-view-W5K-nk-BJv.nib/objects-12.3+.nib</key>
+		<key>ConsentUINative.storyboardc/z74-J0-gFX-view-oHQ-HO-PIc.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FQ52IvkmXIUMijPRZFlwD1PTfKR1qB5kcZCW09bxgFg=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/vk9-MY-be9-view-W5K-nk-BJv.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			FQ52IvkmXIUMijPRZFlwD1PTfKR1qB5kcZCW09bxgFg=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/z74-J0-gFX-view-oHQ-HO-PIc.nib/objects-12.3+.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			rau1vGJl7ToBmPsIWm0PPz8gB0WxoHHxgp/58qtOHJU=
-			</data>
-		</dict>
-		<key>ConsentUINative.storyboardc/z74-J0-gFX-view-oHQ-HO-PIc.nib/runtime.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			rau1vGJl7ToBmPsIWm0PPz8gB0WxoHHxgp/58qtOHJU=
+			Lf3XcWFkEkfaQeAD9w1NPD7zRA3S0DfKfkXVP8Em1yg=
 			</data>
 		</dict>
 		<key>Headers/OTPublishersHeadlessSDK-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lzU+2vuxu7htbvDRpLmw0FjHOL4Cc1yocE3QuGj0ikU=
+			JaAbwsP33ZVu2Coa88Hl5mudMPDSckdmSPD5PkpyJ6M=
 			</data>
 		</dict>
 		<key>Headers/OTPublishersHeadlessSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v2v8MKz8jVdO6PaoTIA+RFwfUa6VehLw/fqvnm41aU0=
-			</data>
-		</dict>
-		<key>Headers/TCF2Encoder.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			semvQpTPkXQJwDb3j1SgRUpPGFPA6VBaxACNuq1h4YQ=
+			wfmuRNX9tv54KOtZu5QNDhTkHTdraIPzfzXeHKLEwo0=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			23JkMbJv65jBLk0RsB0ytbEDu+WnBZx2hQ3SbJIbxLw=
+			C6Pd1tMOrmhjo5s3TSzGOn0EtpYAjv9+pde6wMa6OKk=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6r5Cioj0F66s580qFdzE8NFkznD/tvtL/zNmJfeL1xU=
+			sFxSSGBYF6QwbOZD3WAKouO4R7z0b7MR1YbYyQLbHWk=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n+Qp7ZecD/YtqwFi1mWeZ4l2W/kMTrytqjR8f9sC7Ak=
+			n4+gq/VugdtB8KR68zMyyhzJnU3izOyQIWvBGo0yWvw=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6r5Cioj0F66s580qFdzE8NFkznD/tvtL/zNmJfeL1xU=
+			sFxSSGBYF6QwbOZD3WAKouO4R7z0b7MR1YbYyQLbHWk=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r1tm3qiNUa+CK9Ldy9Cn03XrK0eJYxyAtdxurLJ8UjQ=
+			cmJAwvUZWUgHH2s5Fqpnk5qPUFloudGxxLrm7q5iq+U=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			23JkMbJv65jBLk0RsB0ytbEDu+WnBZx2hQ3SbJIbxLw=
+			C6Pd1tMOrmhjo5s3TSzGOn0EtpYAjv9+pde6wMa6OKk=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RZIBuWG+AbHhexL++2NypB1/Y3CAb3ioEszUZO/9uYw=
+			/iwzjRzlfj+W/ZERxHnt2uiMvtdemFP7Nj3afps6gxQ=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t5Tdgjh1388eMF9nCH4tH1yXio3sFVdib2eSkVSxD6I=
+			xU0LM9v8lUJ3zMFfpjiihDZK9qBLwV0sZhk0OWf1yGs=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RZIBuWG+AbHhexL++2NypB1/Y3CAb3ioEszUZO/9uYw=
+			/iwzjRzlfj+W/ZERxHnt2uiMvtdemFP7Nj3afps6gxQ=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R7o+sqnUlhIiqkNS4pj7tajbDPfkW41klvi3OD3/bIo=
+			jaII5/Dibmsu2tXyw7Terc5QopKaH2NaqgN1VupRVik=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -783,13 +504,6 @@
 			<key>hash2</key>
 			<data>
 			NgfzGV2DI8NMjUUUCj3A9e5uVfY9H20fwQjXbJolkwI=
-			</data>
-		</dict>
-		<key>SnackBarView.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NfrW43Vui9QNEt1l3cARc3UJ4CrlA8CWYMEHiQJtu9Y=
 			</data>
 		</dict>
 	</dict>
